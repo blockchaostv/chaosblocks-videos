@@ -1,0 +1,5 @@
+{
+  "_help": "YouTube playlist IDs per story category. The ID is the part after list= in the playlist link. Empty = skip.",
+  "scary": "",
+  "funny": ""
+}

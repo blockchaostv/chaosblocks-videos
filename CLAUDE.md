@@ -1,18 +1,36 @@
 # ChaosBlocks video factory
 
 This repo makes short animated "block world" story videos for the YouTube channel **ChaosBlocks**
-(owner: blockchaostv). Videos are 1080x1920 Shorts with voiced characters, rendered by code.
+(shown as BlockChaosTV; owner: blockchaostv). Videos are 1080x1920 Shorts with voiced characters, rendered by code.
+YouTube is reached through the **Windsor.ai for Social Media** connector, account `236660`.
 
 ## Make one new video
 1. `bash engine/setup.sh` (installs packages and the voice model; safe to re-run).
-2. Open `ideas.md`, take the first unchecked idea. Write `stories/NNN-slug.json` following `stories/FORMAT.md`
-   (NNN = next number after the highest existing file in `stories/`). Make it original, with a twist and a
-   comment question at the end. Include the `youtube` block (title <= 100 chars, description with #shorts).
-3. `python3 engine/render_story.py stories/NNN-slug.json --stills` and look at a few PNGs in `.work/NNN-slug/`
+
+2. **Pick the story from real performance** (the "smarter stories" step):
+   - Pull per-video stats with the Windsor connector: `get_data`, connector `youtube`, fields
+     `["video", "video_title", "views", "engaged_views"]`, `date_preset` `last_28dT`. Match videos to stories by
+     title (each story's `youtube.title`). If the pull fails or has no rows yet, skip to the default rule below.
+   - Write a short summary to `stats/latest.md` (date, each video's views, scary vs funny average).
+   - **Sequel rule:** if a video has at least 2x the median views of the channel's videos and at least 1,000 views,
+     and no story has `"part_of"` set to its id, make a Part 2 of it now: add a new idea line at the top of the
+     unchecked list in `ideas.md` (same category tag, "Part 2" in the text) and use it.
+   - **Category rule:** otherwise compare the average views of `scary` and `funny` stories. Take the first unchecked
+     idea of the better category, but if the last 2 stories were both that category, take the other one (variety
+     keeps the channel from looking templated). With no data yet, take the first unchecked idea.
+   - **Refill:** if fewer than 8 ideas are unchecked, add 6 new original ideas in the style of the best-performing
+     videos (new plots, never copies), tagged [scary] or [funny].
+
+3. Write `stories/NNN-slug.json` following `stories/FORMAT.md` (NNN = next number after the highest existing file in
+   `stories/`). Set `category` to the idea's tag, `part_of` for sequels, and include the `youtube` block and
+   `pinned_comment`.
+4. `python3 engine/render_story.py stories/NNN-slug.json --stills` and look at a few PNGs in `.work/NNN-slug/`
    (text readable, characters in frame). Fix the story if something looks wrong.
-4. `python3 engine/render_story.py stories/NNN-slug.json` -> `videos/NNN-slug.mp4` (about 3 minutes).
-5. Mark the idea `[x] (NNN-slug)` in `ideas.md`, commit story + video + ideas.md, push to `main`.
-6. The public file URL is `https://raw.githubusercontent.com/blockchaostv/chaosblocks-videos/main/videos/NNN-slug.mp4`.
+5. `python3 engine/render_story.py stories/NNN-slug.json` -> `videos/NNN-slug.mp4` (about 3 minutes).
+6. Mark the idea `[x] (NNN-slug)` in `ideas.md`, commit story + video + ideas.md + stats, push to `main`.
+7. The public file URL is `https://raw.githubusercontent.com/blockchaostv/chaosblocks-videos/main/videos/NNN-slug.mp4`.
+8. After the private upload, if `playlists.json` has an ID for the story's `category`, add the new video to that
+   playlist with the connector action `youtube_add_video_to_playlist`. Empty ID = skip.
 
 ## Rules
 - Never reuse a plot. Family-friendly spooky/funny only. No real people, brands or copyrighted characters.
