@@ -1,0 +1,5 @@
+.work/
+engine/models/
+__pycache__/
+*.part.mp4
+*.tmp.mp4

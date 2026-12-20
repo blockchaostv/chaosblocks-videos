@@ -1,0 +1,49 @@
+{
+  "id": "001-strict-granny",
+  "title": "Grandma's Weird Rules",
+  "series": "ChaosBlocks",
+  "hook": "You're staying at Grandma's tonight. She only has thirteen rules.",
+  "scenes": [
+    {
+      "setting": "granny_room",
+      "caption": "THE RULES",
+      "ui": "RULES BROKEN: 0/13",
+      "cast": ["kid", "granny"],
+      "lines": [
+        {"who": "granny", "text": "Welcome, sweetie! Grandma has a few little rules."},
+        {"who": "granny", "text": "Rule one: shoes off. Rule six: never look at the clock."},
+        {"who": "granny", "text": "And rule thirteen: never, ever say your name out loud."},
+        {"who": "kid", "text": "Okay, Grandma. Easy.", "actions": ["jump"]}
+      ]
+    },
+    {
+      "setting": "granny_room",
+      "caption": "3:00 AM",
+      "ui": "RULES BROKEN: 1/13",
+      "cast": ["kid", "granny"],
+      "lines": [
+        {"who": "narrator", "text": "At three in the morning, you hear ticking."},
+        {"who": "kid", "text": "Wait... what time is it?", "actions": ["scared"]},
+        {"who": "granny", "text": "You looked at the clock.", "actions": ["evil", "red", "shake"], "stamp": "RULE BROKEN!", "pause": 0.3},
+        {"who": "narrator", "text": "The walls start to move. The portrait is watching you."}
+      ]
+    },
+    {
+      "setting": "granny_room",
+      "caption": "THE LAST RULE",
+      "ui": "RULES BROKEN: 1/13",
+      "cast": ["kid", "granny"],
+      "lines": [
+        {"who": "granny", "text": "Tell Grandma your name, sweetie.", "actions": ["glow", "dark"]},
+        {"who": "kid", "text": "My name is...", "actions": ["scared"]},
+        {"who": "narrator", "text": "If you say it, you'll never leave this house."}
+      ]
+    }
+  ],
+  "outro": "Would you say your name? Comment yes or no, and subscribe for part two!",
+  "youtube": {
+    "title": "Grandma's 13 Weird Rules... Don't Break Rule 13 😱",
+    "description": "You're staying at Grandma's tonight. She only has thirteen rules. Rule six: never look at the clock. Rule thirteen: never say your name out loud...\n\nWould you say your name? Comment YES or NO 👇\n🔔 Subscribe to ChaosBlocks for new block stories every week!\n\n#shorts #animation #story #granny #horrorstory #blockanimation",
+    "tags": ["animation", "story", "granny", "horror story", "block animation", "shorts", "chaosblocks"]
+  }
+}
