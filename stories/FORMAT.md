@@ -47,8 +47,16 @@ teacher, neighbor, stranger. `narrator` can speak in any scene without being in 
   `float`, `jump`, `grow`, `scared`
 - whole scene: `red` (room turns red and warps), `dark` (lights dim), `chaos` (furniture flies, baby floats), `shake`
 
-## Writing rules (keep the channel original and monetizable)
-- 45-75 seconds total: hook, 2-4 scenes, outro. Lines short (max ~14 words). 12-20 lines total.
-- Every story needs a clear twist or reveal, and ends on a question for the comments.
+## Writing rules (what works on Shorts now, and keeps the channel monetizable)
+- **The hook is everything.** Most viewers decide in the first 2-3 seconds. The `hook` is spoken right away, 5-12
+  words, and states the premise or a threat: "In this world, ..." / "POV: ..." / "Never ... or ...".
+  The title card shows `title`, so make the title a short, punchy promise (2-5 words).
+- 30-50 seconds total: hook, 2-3 scenes, outro. Lines short (max ~12 words). 8-14 lines total. No slow intros.
+- One clear rule or threat, raised stakes in every scene, then a twist in the last scene.
+- End on a cliffhanger or a choice for the comments ("Would you open the door? Yes or no?"). If the idea says
+  "Part 2", reference part 1 in the hook and ask "Part 3?" in the outro.
+- Mix emotions: spooky + funny works best; an occasional sad/sweet twist makes people share.
+- YouTube title: hook-style, under 70 chars, 1 emoji max. Description: 2 lines of story tease, the comment
+  question, a subscribe line, then 3-6 hashtags including #shorts.
 - Use each idea in `ideas.md` once; mark it `[x]` with the story id when used. Never reuse a plot.
 - Family-friendly spooky/funny: no gore, no real people, no brand names, no copyrighted characters.

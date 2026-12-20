@@ -98,8 +98,8 @@ def build(story, work):
     if hook:
         f = os.path.join(work, f"v{n:03d}.wav"); n += 1
         d = tts(hook, *NARRATOR, f)
-        intro["lines"].append(dict(who="narrator", text=hook, wav=f, start=0.7, dur=d, actions=[]))
-        intro["dur"] = 0.7 + d + 0.6
+        intro["lines"].append(dict(who="narrator", text=hook, wav=f, start=0.15, dur=d, actions=[]))
+        intro["dur"] = 0.15 + d + 0.5
     scenes.append(intro)
     for sc in story["scenes"]:
         cast = sc.get("cast", [])
