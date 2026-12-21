@@ -1,0 +1,53 @@
+{
+  "id": "002-fake-parents",
+  "title": "One Parent Is Fake",
+  "series": "ChaosBlocks",
+  "category": "scary",
+  "hook": "In this world, parents can be replaced at night. Tonight, one is fake.",
+  "scenes": [
+    {
+      "setting": "kitchen",
+      "caption": "FIND THE FAKE",
+      "ui": "TIME LEFT: 6 HOURS",
+      "cast": ["kid", "mom", "dad"],
+      "lines": [
+        {"who": "narrator", "text": "The fake always gets one thing wrong. Find it before sunrise."},
+        {"who": "dad", "text": "Morning, buddy! Want some pancakes? Wait, it's midnight.", "actions": ["jump"]},
+        {"who": "mom", "text": "Your favorite cookies, sweetie. Chocolate chip. Fresh from the oven."},
+        {"who": "kid", "text": "Dad is acting so weird...", "actions": ["scared"]}
+      ]
+    },
+    {
+      "setting": "living_room",
+      "caption": "THE TEST",
+      "ui": "TIME LEFT: 2 HOURS",
+      "cast": ["kid", "dad", "mom"],
+      "lines": [
+        {"who": "kid", "text": "Dad, what's my middle name?"},
+        {"who": "dad", "text": "Um... it starts with a J? I'm so tired, kiddo."},
+        {"who": "kid", "text": "Mom, what's my favorite cookie?"},
+        {"who": "mom", "text": "Chocolate chip. You love chocolate chip.", "actions": ["glitch"]},
+        {"who": "narrator", "text": "But you're allergic to chocolate. Mom knows that.", "pause": 0.4}
+      ]
+    },
+    {
+      "setting": "bedroom_night",
+      "caption": "5:59 AM",
+      "ui": "FAKE FOUND: MOM",
+      "cast": ["kid", "mom"],
+      "lines": [
+        {"who": "kid", "text": "You're not my mom.", "actions": ["scared"]},
+        {"who": "mom", "text": "Clever kid. But you're late.", "actions": ["evil", "red", "shake"], "stamp": "FAKE!"},
+        {"who": "mom", "text": "I didn't come tonight. I've been here for a whole year.", "actions": ["glow", "dark"]},
+        {"who": "narrator", "text": "So where is your real mom?"}
+      ]
+    }
+  ],
+  "outro": "Would you have guessed Mom? Comment yes or no, and subscribe for part two!",
+  "youtube": {
+    "title": "One of Your Parents Is FAKE... Find Them Before Sunrise 😱",
+    "description": "In this world, parents can be replaced at night. Tonight one of them is fake, and the fake always gets one thing wrong...\nBut the fake has a secret nobody saw coming.\n\nWould you have guessed who it was? Comment YES or NO 👇\n🔔 Subscribe to ChaosBlocks for new block stories every week!\n\n#shorts #animation #story #horrorstory #blockanimation #pov",
+    "tags": ["animation", "story", "fake parents", "horror story", "block animation", "shorts", "chaosblocks", "in this world"]
+  },
+  "pinned_comment": "Where is the REAL mom? 👀 Part 2 if this gets 1,000 likes! 🍪"
+}

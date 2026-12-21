@@ -6,7 +6,7 @@ Ordered by what is working on Shorts now (Dec 2026): "In this world..." rule pre
 horror/mystery, emotional twists, and multi-part series with a cliffhanger. Every story must still be a new plot.
 
 - [x] (001-strict-granny) Strict Granny's House: Grandma's rules get weirder; breaking one changes the house.
-- [ ] [scary] In this world, your parents can be replaced at night. Tonight one of them is fake. Find out who before sunrise.
+- [x] (002-fake-parents) [scary] In this world, your parents can be replaced at night. Tonight one of them is fake. Find out who before sunrise.
 - [ ] [funny] In this world, your biggest fear becomes a real monster on your 10th birthday. Yours is... your baby sister.
 - [ ] [scary] Granny Part 2: you escaped Grandma's house. But she just moved in next door. (cliffhanger, ask "Part 3?")
 - [ ] [scary] POV: you're the only one who remembers the family had a fourth kid. Everyone else says "who?"
