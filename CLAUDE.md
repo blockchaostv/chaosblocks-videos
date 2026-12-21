@@ -1,6 +1,6 @@
 # ChaosBlocks video factory
 
-This repo makes short animated "block world" story videos for the YouTube channel **ChaosBlocks**
+This repo makes short animated "block world" story videos for the YouTube channel **blockChaos**
 (shown as BlockChaosTV; owner: blockchaostv). Videos are 1080x1920 Shorts with voiced characters, rendered by code.
 YouTube is reached through the **Windsor.ai for Social Media** connector, account `236660`.
 
@@ -33,6 +33,8 @@ YouTube is reached through the **Windsor.ai for Social Media** connector, accoun
    playlist with the connector action `youtube_add_video_to_playlist`. Empty ID = skip.
 
 ## Rules
+- The channel name is **blockChaos** (not "ChaosBlocks"): use it for `series`, in descriptions ("Subscribe to blockChaos"),
+  in tags (`blockchaos`) and in pinned comments.
 - Never reuse a plot. Family-friendly spooky/funny only. No real people, brands or copyrighted characters.
 - Uploads to YouTube are always **private**; the owner reviews and publishes them himself.
 - Do not commit `engine/models/` or `.work/` (see .gitignore). Keep each video under 50 MB.

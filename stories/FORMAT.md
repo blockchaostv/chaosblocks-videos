@@ -14,7 +14,7 @@ python3 engine/render_story.py stories/NNN-slug.json            # full render ->
 {
   "id": "001-strict-granny",            // same as the file name without .json
   "title": "Grandma's Weird Rules",      // shown on the title card and used as YouTube title base
-  "series": "ChaosBlocks",               // small text above each scene header
+  "series": "blockChaos",                // small text above each scene header
   "category": "scary",                   // "scary" or "funny": the idea's tag; decides the YouTube playlist
   "part_of": "001-strict-granny",        // only for sequels: the id of the earlier part
   "hook": "Narrator line on the title card (one sentence, a question or a promise).",

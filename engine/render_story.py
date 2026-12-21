@@ -383,7 +383,7 @@ def draw_scene(c, sc, t, story):
         bubble(c, sx, sy, ln["text"], stt[1], stt[0], size=42, maxw=560, name=name,
                bg=hexc("#14000a") if creepy else (1, 1, 1, 1), fg=hexc("#ff4d4d") if creepy else (0.1, 0.1, 0.15, 1),
                name_col=hexc("#ff4d4d") if creepy else hexc(CAST[ln["who"]]["col"]))
-    header(c, t, story.get("series", "CHAOSBLOCKS").upper(), (sc.get("caption") or story["title"]).upper()[:26],
+    header(c, t, story.get("series", "BLOCKCHAOS").upper(), (sc.get("caption") or story["title"]).upper()[:26],
            hexc("#1b1033", 0.92), hexc("#ffd166"))
     vignette(c, 0.4 + 0.3 * fl["red"]); fade(c, t, sc["dur"], 0.15, 0.15)
 
