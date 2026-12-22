@@ -29,12 +29,12 @@ YouTube is reached through the **Windsor.ai for Social Media** connector, accoun
 5. `python3 engine/render_story.py stories/NNN-slug.json` -> `videos/NNN-slug.mp4` (about 3 minutes).
 6. Mark the idea `[x] (NNN-slug)` in `ideas.md`, commit story + video + ideas.md + stats, push to `main`.
 7. The public file URL is `https://raw.githubusercontent.com/blockchaostv/chaosblocks-videos/main/videos/NNN-slug.mp4`.
-8. After the private upload, if `playlists.json` has an ID for the story's `category`, add the new video to that
+8. After the upload, if `playlists.json` has an ID for the story's `category`, add the new video to that
    playlist with the connector action `youtube_add_video_to_playlist`. Empty ID = skip.
 
 ## Rules
 - The channel name is **blockChaos** (not "ChaosBlocks"): use it for `series`, in descriptions ("Subscribe to blockChaos"),
   in tags (`blockchaos`) and in pinned comments.
 - Never reuse a plot. Family-friendly spooky/funny only. No real people, brands or copyrighted characters.
-- Uploads to YouTube are always **private**; the owner reviews and publishes them himself.
+- Uploads to YouTube are **public** right away (owner decision 2026-12-22). Never set publish_at.
 - Do not commit `engine/models/` or `.work/` (see .gitignore). Keep each video under 50 MB.
