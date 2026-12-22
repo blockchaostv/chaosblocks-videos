@@ -1,0 +1,8 @@
+{
+  "_help": "Stories already uploaded to YouTube. A video in videos/ that is not listed here is backlog: upload it before making a new one (see CLAUDE.md).",
+  "uploads": [
+    {"id": "001-strict-granny", "youtube_id": "", "date": "2026-12-20"},
+    {"id": "002-fake-parents", "youtube_id": "XktlslbyMv8", "date": "2026-12-21"},
+    {"id": "003-fear-monster", "youtube_id": "f8ZiSX5zj18", "date": "2026-12-22"}
+  ]
+}

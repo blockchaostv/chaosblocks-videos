@@ -4,6 +4,14 @@ This repo makes short animated "block world" story videos for the YouTube channe
 (shown as BlockChaosTV; owner: blockchaostv). Videos are 1080x1920 Shorts with voiced characters, rendered by code.
 YouTube is reached through the **Windsor.ai for Social Media** connector, account `236660`.
 
+## Upload backlog first (one video per day)
+The Windsor plan allows **1 YouTube upload per day** (resets at midnight Pacific). `uploads.json` records every
+story that is on YouTube. Before making a new video, check it: if a `videos/NNN-slug.mp4` exists whose id is not in
+`uploads.json`, **do not make a new video today**. Instead upload the oldest such video (steps 7-8 below, with the
+title/description/tags from its story's `youtube` block), add it to `uploads.json` (id, YouTube video id, date),
+commit + push, and tell the owner. A new video is made only on a day with no backlog.
+After every successful upload, add the story to `uploads.json` in the same commit.
+
 ## Make one new video
 1. `bash engine/setup.sh` (installs packages and the voice model; safe to re-run).
 
