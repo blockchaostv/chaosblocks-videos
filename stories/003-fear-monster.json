@@ -1,0 +1,50 @@
+{
+  "id": "003-fear-monster",
+  "title": "My Fear Came Alive",
+  "series": "blockChaos",
+  "category": "funny",
+  "hook": "In this world, your biggest fear becomes real on your tenth birthday.",
+  "scenes": [
+    {
+      "setting": "living_room",
+      "caption": "HAPPY 10TH BIRTHDAY",
+      "ui": "FEAR LOADING...",
+      "cast": ["kid", "mom", "dad"],
+      "lines": [
+        {"who": "dad", "text": "Make a wish, champ! Then we meet your fear.", "actions": ["jump"]},
+        {"who": "kid", "text": "Please be spiders. I can handle spiders.", "actions": ["scared"]},
+        {"who": "narrator", "text": "The candles go out. Something giggles in the dark.", "actions": ["dark", "shake"], "stamp": "POOF!"}
+      ]
+    },
+    {
+      "setting": "kids_room",
+      "caption": "THE MONSTER",
+      "ui": "FEAR: BABY SISTER",
+      "cast": ["kid", "baby", "mom"],
+      "lines": [
+        {"who": "baby", "text": "Goo goo. Your room is MINE now.", "actions": ["evil", "float", "chaos"]},
+        {"who": "kid", "text": "My biggest fear is... my baby sister?!", "actions": ["scared"]},
+        {"who": "mom", "text": "Aww, she's so cute when she throws your bed."},
+        {"who": "baby", "text": "And I ate your homework. Twice.", "actions": ["grow"], "stamp": "MEGA BABY!"}
+      ]
+    },
+    {
+      "setting": "kitchen",
+      "caption": "THE TWIST",
+      "ui": "FEAR: ???",
+      "cast": ["kid", "baby"],
+      "lines": [
+        {"who": "kid", "text": "Wait. Then who is that in the high chair?", "pause": 0.3},
+        {"who": "baby", "text": "Uh oh. The real baby is awake.", "actions": ["glitch", "red"]},
+        {"who": "narrator", "text": "Now there are two of them. And they're working together."}
+      ]
+    }
+  ],
+  "outro": "What would YOUR fear be? Comment below, and subscribe for part two!",
+  "youtube": {
+    "title": "My Biggest Fear Came Alive... It's My Baby Sister 😂",
+    "description": "In this world, your biggest fear becomes a real monster on your tenth birthday. You hoped for spiders. You got... your baby sister.\nAnd then you find out there are TWO of her.\n\nWhat would YOUR fear be? Comment below 👇\n🔔 Subscribe to blockChaos for new block stories every week!\n\n#shorts #animation #story #funny #blockanimation #inthisworld",
+    "tags": ["animation", "story", "funny story", "baby sister", "block animation", "shorts", "blockchaos", "in this world"]
+  },
+  "pinned_comment": "Which baby is the REAL one? 👶👶 Comment your guess and I'll make Part 2!"
+}
