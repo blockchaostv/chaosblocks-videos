@@ -1,0 +1,51 @@
+{
+  "id": "004-granny-next-door",
+  "title": "Granny Moved In",
+  "series": "blockChaos",
+  "category": "scary",
+  "part_of": "001-strict-granny",
+  "hook": "You escaped Grandma's house without saying your name. Then she moved next door.",
+  "scenes": [
+    {
+      "setting": "outside",
+      "caption": "THE NEW NEIGHBOR",
+      "ui": "RULES BROKEN: 1/13",
+      "cast": ["kid", "mom", "granny"],
+      "lines": [
+        {"who": "mom", "text": "Good news! Grandma bought the house next door!", "actions": ["jump"]},
+        {"who": "kid", "text": "No. No no no. I got out of there!", "actions": ["scared"]},
+        {"who": "granny", "text": "Hello, neighbor. I brought new rules.", "actions": ["evil"], "stamp": "SHE'S BACK!"}
+      ]
+    },
+    {
+      "setting": "bedroom_night",
+      "caption": "3:00 AM AGAIN",
+      "ui": "RULES BROKEN: 2/13",
+      "cast": ["kid", "granny"],
+      "lines": [
+        {"who": "narrator", "text": "At three in the morning, the ticking comes back.", "actions": ["dark"]},
+        {"who": "granny", "text": "Rule fourteen: never look out your window, sweetie.", "actions": ["glow"]},
+        {"who": "kid", "text": "How are you INSIDE my room?!", "actions": ["scared", "shake"]},
+        {"who": "granny", "text": "Grandma's rules follow you everywhere.", "actions": ["red"], "stamp": "RULE 14"}
+      ]
+    },
+    {
+      "setting": "living_room",
+      "caption": "THE TWIST",
+      "ui": "RULES BROKEN: ???",
+      "cast": ["kid", "mom"],
+      "lines": [
+        {"who": "kid", "text": "Mom, Grandma was in my room last night!", "pause": 0.3},
+        {"who": "mom", "text": "Sweetie... shoes off. And never look at the clock.", "actions": ["glitch"]},
+        {"who": "narrator", "text": "Mom knows the rules. Who taught her?", "actions": ["dark", "shake"], "stamp": "MOM TOO?!"}
+      ]
+    }
+  ],
+  "outro": "Is Mom on Grandma's side? Comment your guess. Part three?",
+  "youtube": {
+    "title": "I Escaped Grandma's House... Now She Lives Next Door 😱",
+    "description": "Part 2 of Grandma's 13 Weird Rules. You got out without saying your name. Now Grandma just moved in next door, with new rules.\nAnd at breakfast, Mom starts saying them too.\n\nIs Mom on Grandma's side? Comment your guess 👇\n🔔 Subscribe to blockChaos for Part 3 and new block stories every week!\n\n#shorts #animation #story #scary #blockanimation #granny",
+    "tags": ["animation", "story", "scary story", "granny", "grandma rules", "part 2", "block animation", "shorts", "blockchaos"]
+  },
+  "pinned_comment": "Grandma has rule 14 now... what should rule 15 be? 👵⏰ Best answer goes in Part 3!"
+}
