@@ -9,7 +9,7 @@ horror/mystery, emotional twists, and multi-part series with a cliffhanger. Ever
 - [x] (002-fake-parents) [scary] In this world, your parents can be replaced at night. Tonight one of them is fake. Find out who before sunrise.
 - [x] (003-fear-monster) [funny] In this world, your biggest fear becomes a real monster on your 10th birthday. Yours is... your baby sister.
 - [x] (004-granny-next-door) [scary] Granny Part 2: you escaped Grandma's house. But she just moved in next door. (cliffhanger, ask "Part 3?")
-- [ ] [scary] POV: you're the only one who remembers the family had a fourth kid. Everyone else says "who?"
+- [x] (005-fourth-kid) [scary] POV: you're the only one who remembers the family had a fourth kid. Everyone else says "who?"
 - [ ] [funny] In this world, every lie you tell makes you shrink. Your brother has been lying all day.
 - [ ] [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
 - [ ] [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)

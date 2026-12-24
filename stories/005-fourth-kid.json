@@ -1,0 +1,50 @@
+{
+  "id": "005-fourth-kid",
+  "title": "Who Is Max?",
+  "series": "blockChaos",
+  "category": "scary",
+  "hook": "POV: your family had four kids yesterday. Today, only you remember.",
+  "scenes": [
+    {
+      "setting": "kitchen",
+      "caption": "BREAKFAST FOR THREE",
+      "ui": "KIDS: 3/4",
+      "cast": ["kid", "mom", "sister"],
+      "lines": [
+        {"who": "kid", "text": "Mom, you forgot Max's plate."},
+        {"who": "mom", "text": "Who is Max, sweetie?", "actions": ["glitch"]},
+        {"who": "sister", "text": "It's always been just us three.", "actions": ["glitch"], "stamp": "WHO?!"}
+      ]
+    },
+    {
+      "setting": "kids_room",
+      "caption": "THE EMPTY BED",
+      "ui": "KIDS: 3/4",
+      "cast": ["kid", "dad"],
+      "lines": [
+        {"who": "narrator", "text": "Max's bed is gone. His drawings are blank.", "actions": ["dark"]},
+        {"who": "kid", "text": "Dad, look! His name is still on the wall!", "actions": ["scared"]},
+        {"who": "dad", "text": "That says your name, kiddo.", "actions": ["glitch"]},
+        {"who": "kid", "text": "No... it's fading. Like he's being erased!", "actions": ["shake"], "stamp": "ERASED"}
+      ]
+    },
+    {
+      "setting": "bedroom_night",
+      "caption": "3:00 AM",
+      "ui": "KIDS: 2/4",
+      "cast": ["kid", "brother", "mom"],
+      "lines": [
+        {"who": "brother", "text": "You still remember me. Good.", "actions": ["float", "glitch"], "pause": 0.4},
+        {"who": "brother", "text": "They forgot me first. Tonight they forget you.", "actions": ["glow", "dark"]},
+        {"who": "mom", "text": "Hello? Who's in our kids' room?", "actions": ["red", "shake"], "stamp": "YOU'RE NEXT"}
+      ]
+    }
+  ],
+  "outro": "Would you hide with Max, or make Mom remember? Comment! Part two?",
+  "youtube": {
+    "title": "My Family Forgot My Brother... Now They're Forgetting ME 😱",
+    "description": "Yesterday there were four kids in your family. This morning, everyone says there were only ever three.\nAnd at 3 AM, your missing brother comes back with a warning.\n\nWould you hide with Max, or make Mom remember? Comment below 👇\n🔔 Subscribe to blockChaos for Part 2 and new block stories every week!\n\n#shorts #animation #story #scary #pov #blockanimation",
+    "tags": ["animation", "story", "scary story", "pov", "missing brother", "forgotten", "block animation", "shorts", "blockchaos"]
+  },
+  "pinned_comment": "Mom just asked \"who's in our kids' room?\"... who should save you in Part 2? 👻🛏️"
+}
