@@ -10,7 +10,7 @@ horror/mystery, emotional twists, and multi-part series with a cliffhanger. Ever
 - [x] (003-fear-monster) [funny] In this world, your biggest fear becomes a real monster on your 10th birthday. Yours is... your baby sister.
 - [x] (004-granny-next-door) [scary] Granny Part 2: you escaped Grandma's house. But she just moved in next door. (cliffhanger, ask "Part 3?")
 - [x] (005-fourth-kid) [scary] POV: you're the only one who remembers the family had a fourth kid. Everyone else says "who?"
-- [ ] [funny] In this world, every lie you tell makes you shrink. Your brother has been lying all day.
+- [x] (006-lie-shrink) [funny] In this world, every lie you tell makes you shrink. Your brother has been lying all day.
 - [ ] [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
 - [ ] [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)
 - [ ] [funny] In this world, your shadow does what you really want. Your sister's shadow wants your room.

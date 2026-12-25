@@ -1,0 +1,51 @@
+{
+  "id": "006-lie-shrink",
+  "title": "Every Lie Shrinks You",
+  "series": "blockChaos",
+  "category": "funny",
+  "hook": "In this world, every lie you tell makes you shrink.",
+  "scenes": [
+    {
+      "setting": "kitchen",
+      "caption": "BREAKFAST",
+      "ui": "LIES TODAY: 0",
+      "cast": ["kid", "brother", "mom"],
+      "lines": [
+        {"who": "mom", "text": "Who ate the whole birthday cake?"},
+        {"who": "brother", "text": "Not me! I was asleep all night.", "stamp": "SHRINK!", "actions": ["shake"]},
+        {"who": "kid", "text": "Bro... you just got shorter.", "actions": ["scared"]}
+      ]
+    },
+    {
+      "setting": "living_room",
+      "caption": "LUNCH TIME",
+      "ui": "LIES TODAY: 27",
+      "cast": ["kid", "brother", "dad"],
+      "lines": [
+        {"who": "dad", "text": "Did you finish your homework, buddy?"},
+        {"who": "brother", "text": "Yes. And I cleaned my room. And I fed the fish.", "actions": ["jump"], "stamp": "SHRINK x3!"},
+        {"who": "kid", "text": "He's the size of a juice box now!", "actions": ["scared"]},
+        {"who": "brother", "text": "I'm not tiny. I'm just far away.", "actions": ["chaos"], "stamp": "SHRINK!"}
+      ]
+    },
+    {
+      "setting": "kids_room",
+      "caption": "THE TWIST",
+      "ui": "LIES TODAY: 99",
+      "cast": ["kid", "brother", "mom"],
+      "lines": [
+        {"who": "kid", "text": "Okay. Just tell the truth and you grow back!"},
+        {"who": "brother", "text": "Fine. The truth is... Mom ate the cake.", "pause": 0.4, "actions": ["grow"]},
+        {"who": "mom", "text": "That is a total lie, sweetie.", "actions": ["glitch", "red"], "stamp": "SHRINK!"},
+        {"who": "narrator", "text": "Now Mom is shrinking. And she has a LOT of secrets."}
+      ]
+    }
+  ],
+  "outro": "Who in your family would shrink first? Comment below, and subscribe for part two!",
+  "youtube": {
+    "title": "Every Lie Makes You Shrink... My Brother Lied ALL Day 😂",
+    "description": "In this world, every lie you tell makes you shrink. Your brother has been lying since breakfast.\nNow he's the size of a juice box... and he just found out who REALLY ate the cake.\n\nWho in your family would shrink first? Comment below 👇\n🔔 Subscribe to blockChaos for new block stories every week!\n\n#shorts #animation #story #funny #blockanimation #inthisworld",
+    "tags": ["animation", "story", "funny story", "little brother", "block animation", "shorts", "blockchaos", "in this world"]
+  },
+  "pinned_comment": "How tiny will Mom get? 🤏😂 Comment your guess and I'll make Part 2!"
+}
