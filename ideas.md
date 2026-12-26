@@ -16,7 +16,7 @@ stories, 7-day challenges and "things you shouldn't search" mysteries, with frie
 - [ ] [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
 - [ ] [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)
 - [ ] [scary] School legend: room 13B isn't on the school map. Your teacher just sent you there. (made-up legend, not a real one)
-- [ ] [funny] I did whatever my best friend said for 7 days. Day 7 he said "become the teacher".
+- [x] (007-friend-says) [funny] I did whatever my best friend said for 7 days. Day 7 he said "become the teacher".
 - [ ] [funny] Storytime: "My Mom Thinks I Have Superpowers... I Don't." You fake it all week. Twist: the baby really has them.
 - [ ] [scary] POV: Grandma has a twin sister you never met. Only one of them is nice, and they both want you for dinner. (new plot, granny-style)
 - [ ] [funny] My baby sister got a phone. She ordered 500 pizzas, a pony and a new big brother.

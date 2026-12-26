@@ -1,0 +1,51 @@
+{
+  "id": "007-friend-says",
+  "title": "7 Days of Yes",
+  "series": "blockChaos",
+  "category": "funny",
+  "hook": "I did whatever my best friend said for 7 days.",
+  "scenes": [
+    {
+      "setting": "kids_room",
+      "caption": "DAY 1",
+      "ui": "CHALLENGE: DAY 1/7",
+      "cast": ["kid", "friend"],
+      "lines": [
+        {"who": "friend", "text": "Rule one: you can't say no. Wear socks on your hands."},
+        {"who": "kid", "text": "Easy. I'm basically a sock puppet now.", "actions": ["jump"]}
+      ]
+    },
+    {
+      "setting": "kitchen",
+      "caption": "DAY 4",
+      "ui": "CHALLENGE: DAY 4/7",
+      "cast": ["kid", "friend", "mom"],
+      "lines": [
+        {"who": "friend", "text": "Now eat cereal with orange juice instead of milk."},
+        {"who": "kid", "text": "This is the worst breakfast in human history.", "actions": ["scared"], "stamp": "YUCK!"},
+        {"who": "mom", "text": "Why is my kid wearing socks on his hands?!", "actions": ["shake"]}
+      ]
+    },
+    {
+      "setting": "school",
+      "caption": "DAY 7",
+      "ui": "CHALLENGE: DAY 7/7",
+      "cast": ["kid", "friend", "teacher"],
+      "lines": [
+        {"who": "friend", "text": "Final dare. Become the teacher.", "pause": 0.3, "stamp": "DAY 7!"},
+        {"who": "kid", "text": "Okay class! No homework, and recess lasts forever!", "actions": ["chaos"]},
+        {"who": "teacher", "text": "Wonderful. You'll be grading 300 tests tonight.", "actions": ["evil"]},
+        {"who": "kid", "text": "Wait... who gave him all these dares?!", "actions": ["scared"]},
+        {"who": "friend", "text": "Miss Block did. She wanted a vacation.", "actions": ["glow"], "stamp": "TWIST!"},
+        {"who": "narrator", "text": "And Day 8's dare? Become the principal."}
+      ]
+    }
+  ],
+  "outro": "Would you take the 7 day challenge? Yes or no? Subscribe for Day 8!",
+  "youtube": {
+    "title": "I Did Whatever My Best Friend Said for 7 Days 😂",
+    "description": "For 7 days I couldn't say no to my best friend. Socks on my hands, orange juice cereal...\nThen on Day 7 he dared me to become the teacher. Bad idea.\n\nWould you take the 7 day challenge? Yes or no? Comment below 👇\n🔔 Subscribe to blockChaos for new block stories every week!\n\n#shorts #animation #story #funny #blockanimation #challenge",
+    "tags": ["animation", "story", "funny story", "7 day challenge", "best friend", "school", "block animation", "shorts", "blockchaos"]
+  },
+  "pinned_comment": "Day 8: become the principal 👀 Should I do it? Comment YES and I'll make Part 2! 😂"
+}
