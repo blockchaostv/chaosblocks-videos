@@ -3,7 +3,8 @@
 Each idea is tagged [scary] or [funny] (= the story's `category` and its YouTube playlist).
 How to pick the next idea: see CLAUDE.md step 2. Mark used ideas `[x] (story id)`.
 Ordered by what is working on Shorts now (Dec 2026): "In this world..." rule premises, first-person POV
-horror/mystery, emotional twists, and multi-part series with a cliffhanger. Every story must still be a new plot.
+horror/mystery, emotional twists, and multi-part series with a cliffhanger, first-person "My Mom thinks..." storytime titles (late Dec 2026), and the characters
+that already work on this channel (Granny, the baby sister). Every story must still be a new plot.
 
 - [x] (001-strict-granny) Strict Granny's House: Grandma's rules get weirder; breaking one changes the house.
 - [x] (002-fake-parents) [scary] In this world, your parents can be replaced at night. Tonight one of them is fake. Find out who before sunrise.
@@ -13,6 +14,12 @@ horror/mystery, emotional twists, and multi-part series with a cliffhanger. Ever
 - [x] (006-lie-shrink) [funny] In this world, every lie you tell makes you shrink. Your brother has been lying all day.
 - [ ] [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
 - [ ] [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)
+- [ ] [funny] Storytime: "My Mom Thinks I Have Superpowers... I Don't." You fake it all week. Twist: the baby really has them.
+- [ ] [scary] POV: Grandma has a twin sister you never met. Only one of them is nice, and they both want you for dinner. (new plot, granny-style)
+- [ ] [funny] My baby sister got a phone. She ordered 500 pizzas, a pony and a new big brother.
+- [ ] [scary] In this world, if a voice in the hallway whispers your name, never answer. Grandpa just answered.
+- [ ] [funny] In this world, pets run the house. The cat just fired Dad.
+- [ ] [scary] Episode 1: the new kid at school has no reflection, and he says you don't either. (series, ask "Episode 2?")
 - [ ] [funny] In this world, your shadow does what you really want. Your sister's shadow wants your room.
 - [ ] [funny] POV: Dad's magic trick made Grandma disappear, and now the whole family is vanishing one by one.
 - [ ] [funny] In this world, kids rule and adults go to school. Mom failed the test.
