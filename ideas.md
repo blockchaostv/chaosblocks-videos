@@ -13,7 +13,7 @@ stories, 7-day challenges and "things you shouldn't search" mysteries, with frie
 - [x] (004-granny-next-door) [scary] Granny Part 2: you escaped Grandma's house. But she just moved in next door. (cliffhanger, ask "Part 3?")
 - [x] (005-fourth-kid) [scary] POV: you're the only one who remembers the family had a fourth kid. Everyone else says "who?"
 - [x] (006-lie-shrink) [funny] In this world, every lie you tell makes you shrink. Your brother has been lying all day.
-- [ ] [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
+- [x] (008-basement-door) [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
 - [ ] [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)
 - [ ] [scary] School legend: room 13B isn't on the school map. Your teacher just sent you there. (made-up legend, not a real one)
 - [x] (007-friend-says) [funny] I did whatever my best friend said for 7 days. Day 7 he said "become the teacher".

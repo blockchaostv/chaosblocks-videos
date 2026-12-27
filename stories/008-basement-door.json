@@ -1,0 +1,50 @@
+{
+  "id": "008-basement-door",
+  "title": "Never Open The Basement",
+  "series": "blockChaos",
+  "category": "scary",
+  "hook": "POV: the babysitter has one rule. Never open the basement door.",
+  "scenes": [
+    {
+      "setting": "living_room",
+      "caption": "THE ONE RULE",
+      "ui": "RULES: 1",
+      "cast": ["kid", "neighbor", "baby"],
+      "lines": [
+        {"who": "neighbor", "text": "Snacks, cartoons, bedtime at nine. Easy."},
+        {"who": "neighbor", "text": "Just never open the basement door. Okay?", "actions": ["glow"]},
+        {"who": "kid", "text": "Why? It's just old boxes down there.", "actions": ["scared"]},
+        {"who": "neighbor", "text": "Not tonight it isn't.", "actions": ["evil", "dark"], "stamp": "NEVER OPEN IT"}
+      ]
+    },
+    {
+      "setting": "kitchen",
+      "caption": "KNOCK... KNOCK...",
+      "ui": "DOOR: LOCKED",
+      "cast": ["kid", "baby"],
+      "lines": [
+        {"who": "narrator", "text": "At midnight, something knocks from the other side.", "actions": ["dark", "shake"]},
+        {"who": "kid", "text": "Hello...? Who's down there?", "actions": ["scared"], "pause": 0.4},
+        {"who": "narrator", "text": "A voice whispers your name. It knows your name.", "actions": ["red"], "stamp": "IT KNOWS YOU"}
+      ]
+    },
+    {
+      "setting": "basement",
+      "caption": "THE OTHER BABYSITTER",
+      "ui": "DOOR: OPEN",
+      "cast": ["kid", "neighbor"],
+      "lines": [
+        {"who": "neighbor", "text": "Finally! I've been locked down here all night!", "actions": ["scared"]},
+        {"who": "neighbor", "text": "I'm your real babysitter. Who is upstairs with your sister?", "actions": ["shake"]},
+        {"who": "narrator", "text": "Upstairs, someone starts humming a lullaby.", "actions": ["glitch", "red"], "stamp": "WHO IS UPSTAIRS?!"}
+      ]
+    }
+  ],
+  "outro": "Would you trust the babysitter upstairs or the one in the basement? Comment! Part two?",
+  "youtube": {
+    "title": "My Babysitter Said NEVER Open the Basement... I Did 😱",
+    "description": "The babysitter had only one rule: never open the basement door.\nBut at midnight, something down there whispered your name... and it wasn't what you expected.\n\nWould you trust the babysitter upstairs or the one in the basement? Comment below 👇\n🔔 Subscribe to blockChaos for Part 2 and new block stories every week!\n\n#shorts #animation #story #scary #pov #blockanimation",
+    "tags": ["animation", "story", "scary story", "pov", "babysitter", "basement", "block animation", "shorts", "blockchaos"]
+  },
+  "pinned_comment": "Two babysitters... only one is real 👀 Which one would YOU trust? Part 2 if this gets 1,000 likes! 🚪🔒"
+}
