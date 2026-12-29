@@ -1,0 +1,127 @@
+{
+  "id": "010-fake-superpowers-3d",
+  "title": "Mom Thinks I'm a Superhero",
+  "series": "blockChaos",
+  "category": "funny",
+  "hook": "My mom thinks I have superpowers. I don't. Not even one.",
+  "scenes": [
+    {
+      "setting": "kitchen",
+      "caption": "MONDAY",
+      "ui": "REAL POWERS: 0",
+      "cast": [
+        "kid",
+        "mom",
+        "baby"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "The cookie jar floated! Was that YOU?",
+          "actions": [
+            "scared"
+          ]
+        },
+        {
+          "who": "kid",
+          "text": "Uh... yes. Totally me. I'm super strong now.",
+          "stamp": "FAKE IT!"
+        },
+        {
+          "who": "baby",
+          "text": "Goo goo.",
+          "actions": [
+            "float"
+          ]
+        }
+      ]
+    },
+    {
+      "setting": "living_room",
+      "caption": "WEDNESDAY",
+      "ui": "FAKE POWERS: 12",
+      "cast": [
+        "kid",
+        "mom",
+        "dad",
+        "baby"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Your mom says you can stop time. Show me!"
+        },
+        {
+          "who": "kid",
+          "text": "Freeze, world! ...Did it work?",
+          "actions": [
+            "jump"
+          ]
+        },
+        {
+          "who": "baby",
+          "text": "Ba ba!",
+          "actions": [
+            "glow",
+            "chaos"
+          ],
+          "stamp": "WHOOSH!"
+        },
+        {
+          "who": "dad",
+          "text": "The couch is on the ceiling! You're amazing!",
+          "actions": [
+            "scared"
+          ]
+        }
+      ]
+    },
+    {
+      "setting": "kids_room",
+      "caption": "THE TRUTH",
+      "ui": "REAL POWERS: BABY",
+      "cast": [
+        "kid",
+        "baby"
+      ],
+      "lines": [
+        {
+          "who": "kid",
+          "text": "Okay, tiny hero. I know it's you.",
+          "pause": 0.4
+        },
+        {
+          "who": "baby",
+          "text": "Finally. Keep the secret, and I'll keep yours.",
+          "actions": [
+            "glow",
+            "grow"
+          ],
+          "stamp": "SHE TALKS!"
+        },
+        {
+          "who": "narrator",
+          "text": "Now the baby has a sidekick. And it's you."
+        }
+      ]
+    }
+  ],
+  "outro": "Would you keep the baby's secret? Yes or no? Comment and subscribe to blockChaos!",
+  "youtube": {
+    "title": "My Mom Thinks I Have Superpowers... I Don't (3D) 😂",
+    "description": "My mom thinks I have superpowers. Cookie jars float, couches fly... and I take the credit.\nBut I'm not the one doing it. Someone much smaller is.\n\nWould you keep the baby's secret? Comment below 👇\n🔔 Subscribe to blockChaos for new block stories every week!\n\n#shorts #animation #story #funny #blockanimation #storytime",
+    "tags": [
+      "animation",
+      "story",
+      "funny story",
+      "baby sister",
+      "superpowers",
+      "block animation",
+      "shorts",
+      "blockchaos",
+      "storytime"
+    ]
+  },
+  "pinned_comment": "What power should the baby show next? 👶⚡ Best answer gets Part 2!",
+  "remake_of": "009-fake-superpowers"
+}
