@@ -3,3 +3,4 @@ engine/models/
 __pycache__/
 *.part.mp4
 *.tmp.mp4
+engine/three/node_modules/

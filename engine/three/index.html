@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as world from '/world.js';
+window.world = world;
+window.setupTL = (tl) => { world.setup(tl); return true; };
+window.renderBatch = (list, fmt, q) => list.map(([i, t]) => world.renderFrame(i, t).toDataURL(fmt, q));
+await document.fonts.load('900 100px "Fira Sans"'); await document.fonts.load('800 100px "Fira Sans"');
+window.ready = true;
+</script></body></html>
