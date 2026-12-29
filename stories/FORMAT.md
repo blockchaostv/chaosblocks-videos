@@ -4,8 +4,8 @@ One story = one JSON file in `stories/`, named `NNN-short-slug.json`. Render it 
 
 ```
 bash engine/setup.sh                       # once per fresh workspace
-python3 engine/render_story.py stories/NNN-slug.json --stills   # quick look (PNG frames in .work/)
-python3 engine/render_story.py stories/NNN-slug.json            # full render -> videos/NNN-slug.mp4
+python3 engine/render3d.py stories/NNN-slug.json --stills   # quick look (PNG frames in .work/)
+python3 engine/render3d.py stories/NNN-slug.json            # full 3D render -> videos/NNN-slug.mp4 (~11 min)
 ```
 
 ## Fields

@@ -13,7 +13,7 @@ commit + push, and tell the owner. A new video is made only on a day with no bac
 After every successful upload, add the story to `uploads.json` in the same commit.
 
 ## Make one new video
-1. `bash engine/setup.sh` (installs packages and the voice model; safe to re-run).
+1. `bash engine/setup.sh` (installs packages, the voice model and the 3D engine's npm packages; safe to re-run).
 
 2. **Pick the story from real performance** (the "smarter stories" step):
    - Pull per-video stats with the Windsor connector: `get_data`, connector `youtube`, fields
@@ -32,9 +32,11 @@ After every successful upload, add the story to `uploads.json` in the same commi
 3. Write `stories/NNN-slug.json` following `stories/FORMAT.md` (NNN = next number after the highest existing file in
    `stories/`). Set `category` to the idea's tag, `part_of` for sequels, and include the `youtube` block and
    `pinned_comment`.
-4. `python3 engine/render_story.py stories/NNN-slug.json --stills` and look at a few PNGs in `.work/NNN-slug/`
-   (text readable, characters in frame). Fix the story if something looks wrong.
-5. `python3 engine/render_story.py stories/NNN-slug.json` -> `videos/NNN-slug.mp4` (about 3 minutes).
+4. `python3 engine/render3d.py stories/NNN-slug.json --stills` and look at a few PNGs (`still3d_*.png`) in `.work/NNN-slug/`
+   (text readable, characters in frame, camera not blocked). Fix the story if something looks wrong.
+5. `python3 engine/render3d.py stories/NNN-slug.json` -> `videos/NNN-slug.mp4`. The 3D render takes about 11 minutes, longer
+   than one shell call allows: start it in the background (`nohup ... > .work/render.log 2>&1 &`) and check the log every
+   few minutes until it prints `OK`. (The old 2D renderer `engine/render_story.py` still works as a fallback if the 3D one fails.)
 6. Mark the idea `[x] (NNN-slug)` in `ideas.md`, commit story + video + ideas.md + stats, push to `main`.
 7. The public file URL is `https://raw.githubusercontent.com/blockchaostv/chaosblocks-videos/main/videos/NNN-slug.mp4`.
 8. After the upload, if `playlists.json` has an ID for the story's `category`, add the new video to that
