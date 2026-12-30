@@ -1,0 +1,52 @@
+{
+  "id": "011-new-family",
+  "title": "A New Family Every Birthday",
+  "series": "blockChaos",
+  "category": "scary",
+  "hook": "In this world, you get a new family every birthday.",
+  "scenes": [
+    {
+      "setting": "bedroom_night",
+      "caption": "BIRTHDAY NUMBER NINE",
+      "ui": "FAMILIES: 8",
+      "cast": ["kid", "mom"],
+      "lines": [
+        {"who": "narrator", "text": "At midnight, you wake up somewhere new. Every single year."},
+        {"who": "kid", "text": "My last family forgot me by breakfast.", "actions": ["scared"]},
+        {"who": "mom", "text": "Happy almost-birthday, sweetie! Make a wish."},
+        {"who": "kid", "text": "I wish I could stay. Just this once.", "stamp": "MAKE A WISH"}
+      ]
+    },
+    {
+      "setting": "living_room",
+      "caption": "11:59 PM",
+      "ui": "MIDNIGHT IN: 60s",
+      "cast": ["kid", "dad", "baby"],
+      "lines": [
+        {"who": "dad", "text": "Why are you packing your bag, champ?"},
+        {"who": "kid", "text": "Because tomorrow, you won't know my name.", "actions": ["scared"]},
+        {"who": "narrator", "text": "The clock starts ticking. The lights flicker.", "actions": ["dark", "shake"], "stamp": "11:59"}
+      ]
+    },
+    {
+      "setting": "kitchen",
+      "caption": "MIDNIGHT",
+      "ui": "FAMILY NUMBER: ???",
+      "cast": ["kid", "mom", "baby"],
+      "lines": [
+        {"who": "narrator", "text": "Midnight. You open your eyes... in the same kitchen.", "pause": 0.4},
+        {"who": "mom", "text": "I know your name. I always have.", "actions": ["glow"]},
+        {"who": "mom", "text": "Every year, I find you in your new family.", "stamp": "IT WAS HER"},
+        {"who": "kid", "text": "Wait... you're my REAL mom?", "actions": ["jump"]},
+        {"who": "narrator", "text": "Then the baby whispers: next year, it's MY turn to find you.", "actions": ["glitch", "red"], "stamp": "WHO IS THE BABY?!"}
+      ]
+    }
+  ],
+  "outro": "Would you stay with this family or start over? Comment! Part two?",
+  "youtube": {
+    "title": "Every Birthday I Get a NEW Family... I Don't Want to Leave 😱",
+    "description": "Every birthday at midnight, you wake up in a brand new family. This year, you finally found one you want to keep.\nBut when the clock hits twelve, Mom remembers your name... and the baby knows something too.\n\nWould you stay with this family or start over? Comment below 👇\n🔔 Subscribe to blockChaos for Part 2 and new block stories every week!\n\n#shorts #animation #story #scary #inthisworld #blockanimation",
+    "tags": ["animation", "story", "scary story", "in this world", "new family", "birthday", "pov", "block animation", "shorts", "blockchaos"]
+  },
+  "pinned_comment": "Mom found you again... but who is the baby? 👀 Should Part 2 be the baby's story? 🎂👶"
+}

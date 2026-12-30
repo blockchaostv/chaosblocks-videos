@@ -14,7 +14,7 @@ stories, 7-day challenges and "things you shouldn't search" mysteries, with frie
 - [x] (005-fourth-kid) [scary] POV: you're the only one who remembers the family had a fourth kid. Everyone else says "who?"
 - [x] (006-lie-shrink) [funny] In this world, every lie you tell makes you shrink. Your brother has been lying all day.
 - [x] (008-basement-door) [scary] POV: the babysitter has one rule: never open the basement door. Something inside knows your name.
-- [ ] [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)
+- [x] (011-new-family) [scary] In this world, you get a new family every birthday. You don't want to leave this one. (emotional twist)
 - [ ] [scary] School legend: room 13B isn't on the school map. Your teacher just sent you there. (made-up legend, not a real one)
 - [x] (007-friend-says) [funny] I did whatever my best friend said for 7 days. Day 7 he said "become the teacher".
 - [x] (009-fake-superpowers) [funny] Storytime: "My Mom Thinks I Have Superpowers... I Don't." You fake it all week. Twist: the baby really has them.
