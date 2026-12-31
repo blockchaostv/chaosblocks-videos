@@ -1,0 +1,51 @@
+{
+  "id": "012-baby-phone",
+  "title": "My Baby Sister Got a Phone",
+  "series": "blockChaos",
+  "category": "funny",
+  "hook": "My baby sister got a phone. Ten minutes later, the doorbell rang.",
+  "scenes": [
+    {
+      "setting": "living_room",
+      "caption": "10 MINUTES IN",
+      "ui": "ORDERS: 1",
+      "cast": ["kid", "baby", "mom"],
+      "lines": [
+        {"who": "mom", "text": "Who ordered five hundred pizzas?!", "actions": ["scared"]},
+        {"who": "baby", "text": "Goo goo. Extra cheese.", "actions": ["glow"], "stamp": "500 PIZZAS!"},
+        {"who": "kid", "text": "Mom, take the phone away. NOW."}
+      ]
+    },
+    {
+      "setting": "outside",
+      "caption": "20 MINUTES IN",
+      "ui": "ORDERS: 2",
+      "cast": ["kid", "baby", "mom"],
+      "lines": [
+        {"who": "narrator", "text": "Too late. Something was eating our garden."},
+        {"who": "mom", "text": "Is that... a PONY?", "actions": ["jump"], "stamp": "1 PONY!"},
+        {"who": "baby", "text": "Ba ba! Mine!", "actions": ["float", "chaos"]}
+      ]
+    },
+    {
+      "setting": "living_room",
+      "caption": "ORDER NUMBER 3",
+      "ui": "ORDERS: 3",
+      "cast": ["kid", "baby", "stranger"],
+      "lines": [
+        {"who": "stranger", "text": "Delivery! One brand new big brother.", "pause": 0.4},
+        {"who": "kid", "text": "WHAT? You're replacing ME?", "actions": ["scared"], "stamp": "NEW BROTHER?!"},
+        {"who": "baby", "text": "No, silly. He's for sharing pizza.", "actions": ["glow"]},
+        {"who": "stranger", "text": "And this big box is for the old one.", "actions": ["evil"]},
+        {"who": "narrator", "text": "The return label had my name on it.", "actions": ["dark"]}
+      ]
+    }
+  ],
+  "outro": "Should I hide the phone or hide in the box? Comment and subscribe to blockChaos!",
+  "youtube": {
+    "title": "My Baby Sister Got a Phone... She Ordered a NEW Brother 😂",
+    "description": "My baby sister got a phone. First 500 pizzas, then a pony in the garden...\nThen the doorbell rang: one brand new big brother. And a big box for the old one.\n\nWould you hide the phone or hide in the box? Comment below 👇\n🔔 Subscribe to blockChaos for new block stories every week!\n\n#shorts #animation #story #funny #blockanimation #storytime",
+    "tags": ["animation", "story", "funny story", "baby sister", "baby phone", "block animation", "shorts", "blockchaos", "storytime"]
+  },
+  "pinned_comment": "What should the baby order next? 👶📱 Best answer might become Part 2!"
+}

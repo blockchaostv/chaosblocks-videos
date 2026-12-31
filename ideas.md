@@ -19,7 +19,7 @@ stories, 7-day challenges and "things you shouldn't search" mysteries, with frie
 - [x] (007-friend-says) [funny] I did whatever my best friend said for 7 days. Day 7 he said "become the teacher".
 - [x] (009-fake-superpowers) [funny] Storytime: "My Mom Thinks I Have Superpowers... I Don't." You fake it all week. Twist: the baby really has them.
 - [ ] [scary] POV: Grandma has a twin sister you never met. Only one of them is nice, and they both want you for dinner. (new plot, granny-style)
-- [ ] [funny] My baby sister got a phone. She ordered 500 pizzas, a pony and a new big brother.
+- [x] (012-baby-phone) [funny] My baby sister got a phone. She ordered 500 pizzas, a pony and a new big brother.
 - [ ] [scary] In this world, if a voice in the hallway whispers your name, never answer. Grandpa just answered.
 - [ ] [funny] In this world, pets run the house. The cat just fired Dad.
 - [ ] [scary] Episode 1: the new kid at school has no reflection, and he says you don't either. (series, ask "Episode 2?")
