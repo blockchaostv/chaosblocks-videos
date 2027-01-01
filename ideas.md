@@ -24,7 +24,7 @@ stories, 7-day challenges and "things you shouldn't search" mysteries, with frie
 - [ ] [funny] In this world, pets run the house. The cat just fired Dad.
 - [ ] [scary] Episode 1: the new kid at school has no reflection, and he says you don't either. (series, ask "Episode 2?")
 - [ ] [scary] POV: the hitchhiker you and Dad picked up is wearing your jacket... from next winter. (original legend)
-- [ ] [funny] Survival: you're stuck in the school overnight. The janitor's rules are VERY strange.
+- [x] (013-janitor-rules) [funny] Survival: you're stuck in the school overnight. The janitor's rules are VERY strange.
 - [ ] [scary] Weird fact story: a fungus can control ants. Your new neighbor's garden is full of it, and the kids act strange.
 - [ ] [funny] In this world, you can trade one thing with a stranger every day. Today a stranger wants your voice.
 - [ ] [scary] Things you shouldn't search: your friend typed his own address and the result says "he's already home".

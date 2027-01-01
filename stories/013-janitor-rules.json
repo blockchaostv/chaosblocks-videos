@@ -1,0 +1,52 @@
+{
+  "id": "013-janitor-rules",
+  "title": "The Janitor's Rules",
+  "series": "blockChaos",
+  "category": "funny",
+  "hook": "You're locked in school overnight. The janitor has three rules.",
+  "scenes": [
+    {
+      "setting": "school",
+      "caption": "LOCKED IN AT 6 PM",
+      "ui": "RULES BROKEN: 0/3",
+      "cast": ["kid", "friend", "stranger"],
+      "lines": [
+        {"who": "narrator", "text": "The doors locked. Then the janitor showed up."},
+        {"who": "stranger", "text": "Rule one: at midnight, the desks do homework. Don't help."},
+        {"who": "friend", "text": "Desks can't do homework...", "actions": ["jump"]},
+        {"who": "narrator", "text": "At midnight, every desk started writing.", "actions": ["chaos"], "stamp": "MIDNIGHT!"}
+      ]
+    },
+    {
+      "setting": "school",
+      "caption": "2 AM",
+      "ui": "RULES BROKEN: 1/3",
+      "cast": ["kid", "friend", "stranger"],
+      "lines": [
+        {"who": "friend", "text": "That desk spelled banana wrong! B, A, N...", "speed": 1.1},
+        {"who": "stranger", "text": "You helped it. Now it copies YOUR answers forever.", "actions": ["evil"], "stamp": "RULE BROKEN!"},
+        {"who": "stranger", "text": "Rule two: never mop the floor. The floor mops YOU."},
+        {"who": "kid", "text": "Who would mop a floor at 2 AM?", "actions": ["scared"]}
+      ]
+    },
+    {
+      "setting": "school",
+      "caption": "6 AM",
+      "ui": "RULES BROKEN: 1/3",
+      "cast": ["kid", "stranger", "teacher"],
+      "lines": [
+        {"who": "teacher", "text": "Who is in my classroom at six in the morning?!", "pause": 0.4},
+        {"who": "stranger", "text": "Rule three: never tell the teacher I'm her mom.", "actions": ["jump"], "stamp": "RULE 3?!"},
+        {"who": "teacher", "text": "MOM?! You said you were at bingo!", "actions": ["shake"]},
+        {"who": "narrator", "text": "And that's how I got detention. With the janitor."}
+      ]
+    }
+  ],
+  "outro": "Which rule would you break first? Comment and subscribe to blockChaos!",
+  "youtube": {
+    "title": "Locked in School Overnight... The Janitor's Rules Are WEIRD 😂",
+    "description": "We got locked in school overnight. The janitor had three rules, and the desks started doing homework at midnight...\nRule three was the strangest one of all.\n\nWhich rule would you break first? Comment below 👇\n🔔 Subscribe to blockChaos for new block stories every week!\n\n#shorts #animation #story #funny #blockanimation #storytime",
+    "tags": ["animation", "story", "funny story", "school overnight", "janitor rules", "block animation", "shorts", "blockchaos", "storytime"]
+  },
+  "pinned_comment": "What should the janitor's Rule 4 be? 🧹😂 Best answer might be in Part 2!"
+}
